@@ -1,0 +1,10 @@
+{
+  "name": "the-goodies",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test tests/validar.test.js",
+    "seguridad": "node tests/revisar.js && npm audit",
+    "carga": "node tests/carga.js"
+  }
+}
